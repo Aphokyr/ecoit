@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-11T05:51:28Z",
+  "updatedAt": "2026-12-11T23:28:12Z",
   "source": "ISPRA",
   "attribution": "Contenuti ISPRA – salvo diversa indicazione, licenza CC BY 4.0. Verificare le note della singola pagina.",
   "items": [
+    {
+      "id": "53119ad883bf46dcb4066b50",
+      "category": "clima",
+      "title": "Copernicus, Osservazione della Terra e sistemi di conoscenza per l'agricoltura",
+      "source": "ISPRA",
+      "date": "2026-12-11T15:35:00Z",
+      "summary": "L'innovazione in agricoltura passa anche dallo spazio. I dati satellitari del programma europeo Copernicus, aperti e gratuiti, permettono di osservare colture, territorio e relativi rischi climatici, ma per trasformarli in decisioni servono competenze specifiche. Il webinar si rivolge ai professionisti impegnati principalmente nelle attività agronomiche, nella consulenza, nella pianificazione e gestione delle imprese agricole.",
+      "url": "https://www.isprambiente.gov.it/it/news/copernicus-osservazione-della-terra-e-sistemi-di-conoscenza-per-lagricoltura"
+    },
     {
       "id": "d34693ff4390a2c669bf47c4",
       "category": "natura",
