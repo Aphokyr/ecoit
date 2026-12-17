@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-17T05:50:59Z",
+  "updatedAt": "2026-12-17T13:00:21Z",
   "source": "ISPRA",
   "attribution": "Contenuti ISPRA – salvo diversa indicazione, licenza CC BY 4.0. Verificare le note della singola pagina.",
   "items": [
+    {
+      "id": "e6d78935497ea4f0bd2fcfb5",
+      "category": "rifiuti",
+      "title": "Economia circolare e competitività: ISPRA al fianco delle imprese",
+      "source": "ISPRA",
+      "date": "2026-12-17T07:29:00Z",
+      "summary": "Intervista della Presidente ISPRA Alessandra Gallone a EconomiaCircolare.com Alessandra Gallone ripercorre il proprio impegno sui temi ambientali, prima come insegnante e amministratrice locale e poi come senatrice, fino a contribuire a portare l'ambiente in Costituzione, e spiega perché l'economia circolare sia la risposta per un Paese che sulla carta non ha materie prime, ma può trasformare i rifiuti in risorsa grazie al proprio ingegno e alla capacità manifatturiera. Invita a non spaventarsi di fronte alle direttive europee e a continuare a fare bene ciò che già si fa, mentre ISPRA si mette a disposizione delle imprese con i propri dati, i monitoraggi e un centro nazionale dedicato all'economia circolare.",
+      "url": "https://www.isprambiente.gov.it/it/news/economia-circolare-e-competitivita-ispra-al-fianco-delle-imprese"
+    },
     {
       "id": "53119ad883bf46dcb4066b50",
       "category": "clima",
