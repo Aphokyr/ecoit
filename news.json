@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-21T05:38:21Z",
+  "updatedAt": "2026-12-21T15:16:03Z",
   "source": "ISPRA",
   "attribution": "Contenuti ISPRA – salvo diversa indicazione, licenza CC BY 4.0. Verificare le note della singola pagina.",
   "items": [
+    {
+      "id": "11d431e6bd428a4d479821e8",
+      "category": "clima",
+      "title": "Bilancio idrologico nazionale: stime BIGBANG e indicatori sulla risorsa idrica. Aggiornamento 2024 e 2025",
+      "source": "ISPRA",
+      "date": "2026-12-21T07:56:00Z",
+      "summary": "Nell’ambito delle proprie attività nazionali di idrologia operativa, l’Istituto Superiore per la Protezione e la Ricerca Ambientale ha sviluppato il modello distribuito denominato BIGBANG – Bilancio Idrologico GIS BAsed a scala Nazionale su Griglia regolare per la valutazione sull’Italia del bilancio idrologico mensile sull’Italia e per il calcolo di indicatori rilevanti per la gestione della risorsa idrica e della siccità. Sulla base delle elaborazioni prodotte dall’attuale versione 10.0 del modello BIGBANG, il presente Rapporto fornisce l’aggiornamento al 2024 e al 2025 delle valutazioni a scala nazionale delle componenti del bilancio idrologico e della stima della disponibilità naturale della risorsa idrica rinnovabile. In questa edizione, è stata omessa la descrizione dettagliata dei fondamenti teorici e degli schemi assunti nel modello idrologico BIGBANG, poiché non sostanzialmente mutati rispetto a quanto descritto e pubblicato nel Rapporto ISPRA n. 339/2021 .",
+      "url": "https://www.isprambiente.gov.it/it/news/bilancio-idrologico-nazionale-stime-bigbang-e-indicatori-sulla-risorsa-idrica-aggiornamento-2024-e-2025"
+    },
     {
       "id": "e6d78935497ea4f0bd2fcfb5",
       "category": "rifiuti",
