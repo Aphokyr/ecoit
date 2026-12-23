@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-23T05:59:24Z",
+  "updatedAt": "2026-12-23T13:46:05Z",
   "source": "ISPRA",
   "attribution": "Contenuti ISPRA – salvo diversa indicazione, licenza CC BY 4.0. Verificare le note della singola pagina.",
   "items": [
+    {
+      "id": "e81e611105024af827acef04",
+      "category": "natura",
+      "title": "Rapporti Direttive Natura e Regolamento esotiche invasive (2019 - 2024)",
+      "source": "ISPRA",
+      "date": "2026-12-23T10:35:00Z",
+      "summary": "Pubblicata la Sintesi dello stato di conservazione delle specie e degli habitat di interesse comunitario e delle azioni di contrasto alle specie esotiche di rilevanza unionale in Italia Il volume raccoglie i risultati emersi dalle tre rendicontazioni trasmesse dall’Italia alla Commissione Europea nel 2025 nell’ambito delle Direttive Habitat e Uccelli e del Regolamento sulle specie esotiche invasive, per il periodo 2019-2024. Si tratta del secondo rapporto di sintesi dei tre report nazionali sessennali, dopo il Rapporto ISPRA 349/2021 in cui per la prima volta sono stati pubblicati congiuntamente i risultati del precedente ciclo di rendicontazione (2013-2018).",
+      "url": "https://www.isprambiente.gov.it/it/news/rapporti-direttive-natura-e-regolamento-esotiche-invasive-2019-2024"
+    },
     {
       "id": "6be0902490284929d3406745",
       "category": "acqua",
